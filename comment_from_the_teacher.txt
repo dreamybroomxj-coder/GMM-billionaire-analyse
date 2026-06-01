@@ -1,0 +1,66 @@
+Strengths & Extra Credit (+2 Bonus Points):
+
+ 
+
+Good Transformations: You correctly identified the right-skewed wealth data and used log transformations for both your charts and your regressions.
+
+ 
+
+ 
+
+Advanced Models: Your use of the Gaussian Mixture Model (GMM) to find age peaks is an excellent addition and shows deep thinking.
+
+ 
+
+ 
+
+Clear Code: Your Python code uses functions well and is easy to read.
+
+ 
+
+ 
+
+Extra Credit: +2 points for applying the GMM model.
+
+ 
+
+Mistakes & Area for Deductions (-14 Points):
+
+ 
+
+ You only ran Simple Linear Regressions one variable at a time in a loop. You did not build a multiple regression model to see how variables work together.
+
+ 
+
+ 
+
+No Analysis of Residuals (-7 pts): You provided the R-squared values for your regressions , but you never checked or plotted your residuals. You must always check a residual plot to prove your regression errors are normal.
+
+ 
+
+ 
+
+Logic Order Error (-4 pts): You ran a Z-test assuming the age data followed a normal distribution. Right after that, you ran a Shapiro-Wilk test which proved the data was not normal. You must test for normality first, and if it fails, use a non-parametric test instead of a Z-test.
+
+ 
+
+ 
+
+Grammar Typo (-1 pt): In Section 1.2, you wrote "an inherent patterns". Always proofread.
+
+ 
+
+Coding Efficiency (-2 pts): Avoid for loop if it can use vectors.
+Score Breakdown:
+
+Introduction: 9 / 10 (Point deducted for typo)
+
+Statistical Analysis: 34 / 45 (Points deducted for missing residuals, and testing order)
+
+Key Insights and Conclusions: 15 / 15
+
+Jupyter Notebook / Code: 28 / 30
+
+Extra Credit: 2 / 10
+
+Final Score: 88 / 100
